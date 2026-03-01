@@ -44,7 +44,7 @@ Python GUI utility for automated system shutdown.
 
 ---
 
-### 🔹 [Simple Weather Forecast CLI](https://github.com/Mike0Fouad/Simple-Weather-Forecast-Application-Script)
+### 🔹 [Weather Forecast CLI](https://github.com/Mike0Fouad/Weather-Forecast-Application-Script)
 Command-line weather forecast tool.  
 - 🌍 Lookup by IP, city, or coordinates  
 - 🔗 Powered by **OpenWeatherMap API**  
