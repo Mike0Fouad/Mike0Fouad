@@ -53,6 +53,20 @@ Command-line weather forecast tool.
 
 ---
 
+### 🔹 [Django CRM](https://github.com/Mike0Fouad/dcrm)
+Command-line weather forecast tool.  
+- Customer Records Management:
+    -View all customer records on the home page
+    -Add new customer records
+    =View individual customer record details
+    -Update existing customer records
+    -Delete customer records 
+- 🔗 Powered by **Django**  
+- ⚙️ Responsive Web Interface: Built with Django templates and Bootstrap for a clean, user-friendly experience and minimal design
+- 🖥️ Tech: Python, Django, MySQL, dotenv, Bootstrap
+
+---
+
 ## 📫 Connect With Me
 - 📧 [Email](mailto:michael42fouad@gmail.com)  
 - 🔗 [LinkedIn](https://www.linkedin.com/in/mike00michael000)  
